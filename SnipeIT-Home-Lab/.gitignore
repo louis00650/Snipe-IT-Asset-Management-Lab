@@ -1,0 +1,10 @@
+# Never publish actual backups or credentials
+.env
+.env.*
+*.zip
+*.sql
+*.bak
+*.pem
+*.key
+*.log
+private/

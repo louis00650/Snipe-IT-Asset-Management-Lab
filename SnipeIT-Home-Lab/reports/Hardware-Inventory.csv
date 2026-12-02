@@ -1,0 +1,7 @@
+﻿"AssetTag","AssetName","SerialNumber","Model","StatusLabel","Status","AssignedTo","Location"
+"M08-LAP-001","M08-LT-001","LAB-M08-DL5440-001","Dell Latitude 5440","Ready to Deploy","deployable",,"IT Storeroom"
+"M07-LAP-003","M07-LT-003","LAB-M07-DL5440-003","Dell Latitude 5440","Ready to Deploy","deployed","Jamie Ho","Vancouver Studio"
+"M07-LAP-002","M07-LT-002","LAB-M07-DL5440-002","Dell Latitude 5440","Ready to Deploy","deployable",,"IT Storeroom"
+"M07-LAP-001","M07-LT-001","LAB-M07-DL5440-001","Dell Latitude 5440","Ready to Deploy","deployed","Morgan Chan","Vancouver Studio"
+"NS-LAP-002","NS-LT-002","LAB-DL5440-002","Dell Latitude 5440","Ready to Deploy","deployable",,"IT Storeroom"
+"NS-LAP-001","NS-LT-001","LAB-DL5440-001","Dell Latitude 5440","Ready to Deploy","deployed","Ethan Lee","Vancouver Studio"
